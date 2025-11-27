@@ -1,7 +1,7 @@
 package com.learn.strategy;
 
 /**
- * Стандартная стратегия: 50 рублей за каждый день просрочки.
+ * Стандартная стратегия: 50 рублей за каждый день просрочки (standardFine).
  */
 public class StandardFineStrategy implements FineCalculationStrategy {
     @Override

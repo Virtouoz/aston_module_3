@@ -4,15 +4,15 @@ import com.learn.object.Book;
 import com.learn.object.Student;
 
 /**
- * Проверяет, не превышен ли лимит книг у студента (maxBooks = 5).
+ * Проверяет, не превышен ли лимит книг у студента (MAX_BOOKS = 5).
  */
 public class BorrowLimitHandler extends BookIssueHandler {
+    private static final int MAX_BOOKS = 5;
 
     @Override
     public boolean handleIssue(Student student, Book book) {
-        int maxBooks = 5;
-        if (student.getBorrowedBooks().size() >= maxBooks) {
-            System.out.println(student.getName() + " уже взял максимум книг (" + maxBooks + ")");
+        if (student.getBorrowedBooks().size() >= MAX_BOOKS) {
+            System.out.println(student.getName() + " уже взял максимум книг (" + MAX_BOOKS + ")");
             return false;
         }
         System.out.println("Лимит книг не превышен");

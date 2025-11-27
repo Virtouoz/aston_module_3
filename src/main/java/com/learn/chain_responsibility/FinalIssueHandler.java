@@ -7,7 +7,6 @@ import com.learn.object.Student;
  * Финальный обработчик — фактически выдаёт книгу.
  */
 public class FinalIssueHandler extends BookIssueHandler {
-
     @Override
     public boolean handleIssue(Student student, Book book) {
         book.setAvailable(false);

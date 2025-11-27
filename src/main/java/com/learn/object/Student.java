@@ -56,6 +56,6 @@ public class Student {
 
     @Override
     public String toString() {
-        return "Студент: " + name + " (ID: " + id + ")";
+        return String.format("Студент: %s (ID: %s)", name, id);
     }
 }

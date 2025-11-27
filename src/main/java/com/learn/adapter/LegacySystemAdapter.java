@@ -10,6 +10,7 @@ public class LegacySystemAdapter {
     private final LegacyLibrarySystem legacy = new LegacyLibrarySystem();
 
     public void issueBook(Student student, Book book) {
+        System.out.println("[Адаптер] преобразование/приведение");
         legacy.issueBookToStudent(student.getId(), book.getIsbn());
     }
 }

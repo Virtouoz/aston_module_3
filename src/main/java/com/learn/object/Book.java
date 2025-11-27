@@ -1,5 +1,9 @@
 package com.learn.object;
 
+/**
+ * Представляет книгу в библиотеке.
+ * Содержит ISBN, название, автора и статус доступности.
+ */
 public class Book {
     private final String isbn;
     private final String title;
@@ -26,6 +30,6 @@ public class Book {
 
     @Override
     public String toString() {
-        return title + " — " + author + " (ISBN: " + isbn + ")";
+        return String.format("%s — %s (ISBN: %s)", title, author, isbn);
     }
 }
